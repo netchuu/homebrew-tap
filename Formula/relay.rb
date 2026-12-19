@@ -3,37 +3,37 @@
 class Relay < Formula
   desc "Answer Claude Code prompts from your phone"
   homepage "https://relay.relay-cloud.workers.dev"
-  version "0.10.21"
+  version "0.10.22"
   license "Apache-2.0"
 
   # Bottles hold the same signed binaries as the tarballs below. Pouring one skips Homebrew's
   # source-build checks, which fail on an Xcode or CLT older than the running macOS.
   bottle do
-    root_url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.21"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "1de9634ea995d82feb9f7016c325c4baa12d00488b281279d94963108020e62a"
-    sha256 cellar: :any_skip_relocation, ventura:       "79442b82b09019907844aa452d947c396d1d514ee3b06c80fced92721128de07"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "295dab4e692379b9c172981786d6386a3e576dc73e465e7f95a57ce425ad1f3c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "90611e8ac992aacb9e7c14fa64214d55b19f490db8bfa38469af67ac48d71717"
+    root_url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.22"
+    sha256 cellar: :any_skip_relocation, arm64_ventura: "b7c1fb3c4b66ccc5e9fd1e72a2812446560059b5995e705398888a5c6ac37632"
+    sha256 cellar: :any_skip_relocation, ventura:       "857fcbca4cab6e4bc09cfa4ef6473fdadbfb48703951b0e56e6a03348ff4e385"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "61761e9af97d4e0cc368ecc058fd83c04cc51f00290d5ff2a596b62881360312"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "cb5545381f32122b51b53070ab6400a1fe0d9cf8315432e4ee7af8788c3b85ac"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.21/relay-0.10.21-darwin-arm64.tar.gz"
-      sha256 "702187ac6a34ea3b1af1adb8375a17b49566b20bcfcd4b4f97c92799665995c9"
+      url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.22/relay-0.10.22-darwin-arm64.tar.gz"
+      sha256 "b8be0f907f17ba072ade1af366e8b75a245744cf9e29f259b9bc79296135fc67"
     end
     on_intel do
-      url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.21/relay-0.10.21-darwin-x64.tar.gz"
-      sha256 "2d966af2ef8c4ab3fb04702f3c691c909ac80952a3d31a6a1d232372d6adcec0"
+      url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.22/relay-0.10.22-darwin-x64.tar.gz"
+      sha256 "080ea4c3ec9cbe8874483218324f3490515baea49963bf4906a4fcee6e3283f1"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.21/relay-0.10.21-linux-arm64.tar.gz"
-      sha256 "1ad6ac84eb2abc062c16427847872898b71691ad9e9e9c6e4746532831976285"
+      url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.22/relay-0.10.22-linux-arm64.tar.gz"
+      sha256 "4ee1199e313eff0acfc3b858299c6c8daebeb3632af0902e75cbe1a995fce221"
     end
     on_intel do
-      url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.21/relay-0.10.21-linux-x64.tar.gz"
-      sha256 "c87612d50db122e9f37a66d07b547b1d3fda380ae7be640323322febb1d0501c"
+      url "https://github.com/netchuu/homebrew-tap/releases/download/v0.10.22/relay-0.10.22-linux-x64.tar.gz"
+      sha256 "7027b3885577f50797bfb383077940f4275e9bb069636ad0d623b9024aa6f791"
     end
   end
 
